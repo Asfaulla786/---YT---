@@ -1,7 +1,7 @@
 telegram:
-  api_id: 00000000000
-  api_hash: "REPLACE-WITH-TELEGRAM-API-HASH"
-  token: "REPLACE-WITH-TELEGRAM-TOKEN"
+  api_id: 27280333
+  api_hash: "100da50d76749d152c5f6884a36c072d"
+  token: "8056213486:AAHnXKZ37A8xN5Vi4_yr81oN--qJowPLq-E"
   lang_code: !!str "en"
   max_upload_tasks: 5
   url_validation_regexes:
@@ -17,7 +17,7 @@ telegram:
         upload_video_file: !!bool False
         upload_video_max_file_size: 2147483648
         forward_to_group: !!bool False
-        forward_group_id: -00000000000  # Group or channel ID.
+        forward_group_id: -4632421568  # Group or channel ID.
         silent: !!bool False
         video_caption:
           include_title: !!bool True
@@ -29,8 +29,8 @@ telegram:
     upload_video_file: !!bool False
     upload_video_max_file_size: 2147483648
     upload_to_chat_ids:  # User, group or channel IDs.
-      - 22222222222
-      - -33333333333
+      - -4632421568
+      - -4632421568
     silent: !!bool False
     video_caption:
       include_title: !!bool True
